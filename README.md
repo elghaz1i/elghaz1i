@@ -13,8 +13,8 @@
   <a href="https://www.linkedin.com/in/elgabdessamad">
     <img src="https://img.shields.io/badge/LinkedIn-Abdessamad%20EL%20GHAZOUANI-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile">
   </a>
-  <a href="https://github.com/elghaz1i">
-    <img src="https://img.shields.io/badge/GitHub-elghaz1i-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile">
+  <a href="mailto:elghazouanisamad@gmail.com">
+    <img src="https://img.shields.io/badge/Email-elghazouanisamad%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Abdessamad EL GHAZOUANI">
   </a>
 </p>
 
@@ -72,4 +72,4 @@ I'm open to junior web development opportunities, internships and collaborative
 projects.
 
 - [LinkedIn](https://www.linkedin.com/in/elgabdessamad)
-- [GitHub](https://github.com/elghaz1i)
+- [Email](mailto:elghazouanisamad@gmail.com)
